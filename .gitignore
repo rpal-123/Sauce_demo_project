@@ -6,3 +6,12 @@ node_modules/
 /blob-report/
 /playwright/.cache/
 /playwright/.auth/
+
+
+#agents
+.github/agents/playwright-test-generator.agent.md
+.github/agents/playwright-test-planner.agent.md
+.github/agents/playwright-test-healer.agent.md
+
+#mcp
+.vscode/mcp.json
